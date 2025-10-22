@@ -211,3 +211,11 @@ Created sample hooks in .kamal/hooks
        force  config/cable.yml
 ```
 From what I can tell, tailwind is the new default css I should use.  So I set that up.
+
+***Start with TailwindCSS***
+```
+rails g scaffold post title:string comment:text
+```
+I made a simple table to see how to format pages with tailwind.
+
+Since I'm using tailwind, I should start the server with bin/dev instead of bin/rails s.
